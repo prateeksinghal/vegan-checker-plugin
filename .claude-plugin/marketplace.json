@@ -1,0 +1,11 @@
+{
+  "name": "vegan-checker",
+  "owner": { "name": "Prateek Singhal" },
+  "plugins": [
+    {
+      "name": "vegan-ingredient-check",
+      "source": "./plugins/vegan-ingredient-check",
+      "description": "Checks whether a product is vegan from its ingredient list, label, product link or material tag."
+    }
+  ]
+}
