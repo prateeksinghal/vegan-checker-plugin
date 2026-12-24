@@ -1,6 +1,6 @@
 ---
-name: "vegan-ingredient-check"
-description: "Checks whether a product is vegan. Use when the user sends a product photo, label, ingredient list, material tag, product link or just a product or ingredient name (food, drink, alcohol, cosmetic, supplement, shoes, clothing) with no message or other stated purpose, or asks if something is vegan or animal-derived. The user does not need to say 'check if this is vegan'. Once a check has been done in a chat, use it for every further product photo, link or name sent there. Do not use when the user wants something else from the product, such as price, reviews, allergens, nutrition, translation or care instructions, or for general vegan topics such as recipes, nutrition or ethics."
+name: vegan-ingredient-check
+description: Checks whether a product is vegan. Use when the user sends a product photo, label, ingredient list, material tag, product link or just a product or ingredient name (food, drink, alcohol, cosmetic, supplement, shoes, clothing) with no message or other stated purpose, or asks if something is vegan or animal-derived. The user does not need to say 'check if this is vegan'. Once a check has been done in a chat, use it for every further product photo, link or name sent there. Do not use when the user wants something else from the product, such as price, reviews, allergens, nutrition, translation or care instructions, or for general vegan topics such as recipes, nutrition or ethics.
 ---
 
 # Vegan ingredient check
