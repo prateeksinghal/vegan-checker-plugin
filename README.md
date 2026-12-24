@@ -4,6 +4,23 @@ A Claude plugin that checks whether a product is vegan from a photo, text or pro
 
 ## Install
 
-In Claude, go to **Customize > Plugins**, choose **Add > Add marketplace**, and enter this repository's address. Then turn on **vegan-ingredient-check**.
+### Claude on the web, Claude Desktop and Cowork
 
-This repository is private, so only people with access to it on GitHub can add it.
+1. Open **Customize** and go to the **Plugins** tab.
+2. Click **Add**, then **Add marketplace**.
+3. Choose **Add from a repository** and enter `prateeksinghal/vegan-checker-plugin`.
+4. Turn on **vegan-ingredient-check**.
+
+### Claude Code (2.1.275 or later)
+
+```
+/plugin install vegan-ingredient-check --marketplace prateeksinghal/vegan-checker-plugin
+```
+
+## Use
+
+Send Claude a photo of a label, an ingredient list or a product link, or ask whether a product is vegan. Keep web search on so Claude can check manufacturer statements and certifications.
+
+## License
+
+[MIT](LICENSE)
