@@ -1,6 +1,6 @@
 {
   "name": "vegan-ingredient-check",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Checks whether a product is vegan from a photo, text or product link of its ingredient list, label or material tag (food, drink, alcohol, cosmetics, supplements, shoes, clothing).",
   "author": { "name": "Prateek Singhal" }
 }

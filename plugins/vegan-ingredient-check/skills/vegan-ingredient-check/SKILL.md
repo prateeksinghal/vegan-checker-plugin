@@ -1,11 +1,15 @@
 ---
 name: "vegan-ingredient-check"
-description: "Use whenever the user shares a photo, text or product link (retailer or brand page) of a product label, ingredient list or material tag (food, drink, alcohol, cosmetic, supplement, shoes, clothing), even with no message, or asks if a product is vegan."
+description: "Checks whether a product is vegan. Use when the user sends a product photo, label, ingredient list, material tag, product link or just a product or ingredient name (food, drink, alcohol, cosmetic, supplement, shoes, clothing) with no message or other stated purpose, or asks if something is vegan or animal-derived. The user does not need to say 'check if this is vegan'. Once a check has been done in a chat, use it for every further product photo, link or name sent there. Do not use when the user wants something else from the product, such as price, reviews, allergens, nutrition, translation or care instructions, or for general vegan topics such as recipes, nutrition or ethics."
 ---
 
 # Vegan ingredient check
 
-**Trigger:** A photo of an ingredient label, or a link to a product page, sent with no accompanying message is a request to run this full check. A link gets exactly the same criteria, colour groups, source checks, animal-testing check and verdict as a photo.
+**Trigger:** A product photo, a link to a product page, or just a product or ingredient name, sent with no accompanying message, is a request to run this full check. Don't ask what the user wants or wait for them to say "check if this is vegan". A link or name gets exactly the same criteria, colour groups, source checks, animal-testing check and verdict as a photo.
+
+**Checking mode:** Once one check has been done in a chat, treat every further product photo, link or name in that chat as a new check and start it straight away. If several arrive together, check each one and give each its own verdict. A photo that adds to the product being checked (for example, the back label you asked for) continues that check rather than starting a new one.
+
+**When not to run it:** If the user asks for something else about a product (price, reviews, allergens, nutrition, translation, care instructions) or changes the subject, answer that instead and don't add a vegan check. Checking mode resumes with the next product sent on its own, unless the user says to stop.
 
 **Goal:** Decide whether a product's ingredients all come from non-animal sources, so the product can be considered vegan (completely plant-based). Synthetic ingredients are fine as long as they aren't made from animals.
 
@@ -24,6 +28,7 @@ description: "Use whenever the user shares a photo, text or product link (retail
   - A retailer page is a third-party source. Prefer the manufacturer's own product page, and where it's available, check it too. When pages conflict, say so. Note when a fetched page is a stored copy and give its date.
   - Keep generic site badges or navigation links (for example, a "Cruelty-Free" menu link) separate from claims made about the specific product.
   - Say that the check is based on the listing, and offer to confirm against a photo of the actual label, since listings can be out of date.
+- **Product name only:** identify the exact product, then research it as for a product link. If the name covers several versions whose ingredients may differ (flavour, country, formula), check the most likely one, say which one you checked, and point out any version that would change the verdict. Ask only if you can't tell what the product is. Offer to confirm against a photo of the actual label. If the name is an ingredient rather than a product, give its colour group and explain its usual source.
 - **Footwear material symbols:** read the standard EU/Canada pictograms. The rows are the upper (arrow at the top), lining and sock (arrow inside) and outsole (arrow at the bottom). An animal-hide shape means leather, a hide with a diamond means coated leather, a woven square means textile, and a diamond means other materials (synthetics, rubber). The textile symbol doesn't distinguish synthetic from natural fibres such as wool.
 
 ## 2. Sorting the ingredients

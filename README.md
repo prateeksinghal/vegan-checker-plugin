@@ -19,7 +19,7 @@ A Claude plugin that checks whether a product is vegan from a photo, text or pro
 
 ## Use
 
-Send Claude a photo of a label, an ingredient list or a product link, or ask whether a product is vegan. Keep web search on so Claude can check manufacturer statements and certifications.
+Send Claude a photo of a label, an ingredient list, a product link or just a product name. You don't need to ask "is this vegan?". Keep sending products in the same chat to check more. Keep web search on so Claude can check manufacturer statements and certifications.
 
 ## License
 
